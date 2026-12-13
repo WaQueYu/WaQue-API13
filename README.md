@@ -1,0 +1,9 @@
+# WaQue-API13
+
+FF14 台服 Dalamud API13 插件下載來源。
+
+單一索引：`https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/repo.json`
+
+各插件獨立管理版本；已發布的舊版套件保留。僅收錄完成授權核對並經批准的套件。目前索引為空，尚未正式上架插件。
+
+第三方插件的著作權及授權條件依各套件所附文件為準。
