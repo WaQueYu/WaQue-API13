@@ -1,0 +1,70 @@
+{
+  "version": "1.0.1.27",
+  "name": "WrathCombo TW03 PvE LB Guard",
+  "candidate": true,
+  "api_level": 13,
+  "previous_version": "1.0.1.26",
+  "previous_package": "packages/WrathCombo/1.0.1.26/6d5e097582fb098b68cabe441cae843c1ef185ef/latest.zip",
+  "previous_published_dll_sha256": "bbace85a246d775bab223b80e07a09ac352afe92792168a3bf85802c7e208041",
+  "development_base_sha256": "35eda56266c3a8d35ce87bd94c017b28e6be176652f2076fe6fe53075e8be04d",
+  "base_comparison": "Published TW02b differs from development base in 7 version-metadata bytes only.",
+  "original_candidate_dll_sha256": "556351db782b3b1bb950b360fa8b1547e0828671e778a2feeb19e98baf648603",
+  "release_dll_sha256": "b4bb442c78da3921e77a13379b702b0173b40a19c017bb0ebc108d21d0050770",
+  "version_normalization": {
+    "from": "1.0.1.25",
+    "to": "1.0.1.27",
+    "byte_offsets": [
+      1022576,
+      2003059,
+      2003073,
+      2003596,
+      2003604,
+      2003970,
+      2004334,
+      2004474
+    ],
+    "old_values": [
+      25,
+      53,
+      53,
+      25,
+      25,
+      53,
+      53,
+      53
+    ],
+    "new_values": [
+      27,
+      55,
+      55,
+      27,
+      27,
+      55,
+      55,
+      55
+    ]
+  },
+  "package_sha256": "533fa707673551495ab259b074042c27026109673c83b5b366205afddbd545f3",
+  "package_git_blob": "cd6b934f02e41e4cf71a97dce6db9a518fabcdfc",
+  "package_bytes": 1076165,
+  "archive_validation": {
+    "entries": 13,
+    "unchanged_entries": 11,
+    "changed_entries": [
+      "WrathCombo.dll",
+      "WrathCombo.json"
+    ],
+    "all_crc_checked": true
+  },
+  "offline_validation": {
+    "lb_helper": "145/145",
+    "opener_regression": "44/44",
+    "unchanged_methods": 4982,
+    "modified_existing_methods": 2,
+    "new_helper_methods": 3,
+    "branch_switch_targets": 19810,
+    "assembly_references": "unchanged"
+  },
+  "live_game": "not tested",
+  "root_cause": "PvE LB history did not directly reproduce issue; defensive candidate."
+}
