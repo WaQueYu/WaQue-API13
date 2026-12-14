@@ -83,5 +83,36 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
     "Changelog": "沿用 v1.1.4 既有成品。沒有更改 DLL、設定或版本；遊戲實機與完整網站即時比對仍待驗收。"
+  },
+  {
+    "Author": "Anomek",
+    "Name": "AnoMech",
+    "InternalName": "AnoMech",
+    "AssemblyVersion": "0.5.2.73",
+    "Description": "在本機端生成模擬的小隊隊員與頭目，讓你不用湊齊小隊也能練習大型任務的機制。",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "top",
+      "omega",
+      "protocol",
+      "ultimate",
+      "practice",
+      "simulator"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/anomek/AnoMech/master/images/icon.png",
+    "Punchline": "另一個 FFXIV 機制模擬器。前往旅店並開始練習。",
+    "Changelog": "v0.72：P4-1 日野碎靈一擊北側分散後退，保護未來的碎片；保留展翼及製作職業隔離。｜原始 DLL 不變；附 AGPL 對應原始碼與依賴授權。遊戲內驗收待完成。",
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/packages/AnoMech/0.5.2.73",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/AnoMech/0.5.2.73/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/AnoMech/0.5.2.73/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/AnoMech/0.5.2.73/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": false
   }
 ]

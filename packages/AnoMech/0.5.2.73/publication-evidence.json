@@ -1,0 +1,13 @@
+{
+  "version": "0.5.2.73",
+  "revision": "v0.72",
+  "api": 13,
+  "source_archive_sha256": "9ac65904d29a4eae668a68a2a973db448d6ddd069b21856fa71aa4817addc17e",
+  "original_install_zip_sha256": "a5df39d4c03349d307a8c8cd5b4c21613b0517622fa033e19a6647a3e6deb546",
+  "install_sha256": "fb30dd56fc0bf7466a20b7543cfa4c5f411028207b174e594e4ea5738a56ba79",
+  "source_sha256": "3d26839b18122d0e173ce6e11504f2783327883704f5b65610ef1959cbd7b7be",
+  "dll_sha256": "62d99390afcfd322f5594cd786d274fb60a9989cd8e196f02ce3c67a834cf66c",
+  "unchanged_original_files": 8,
+  "license_files_added": 4,
+  "game_runtime_tested": false
+}
