@@ -1,10 +1,10 @@
 [
   {
-    "Author": "The Combat Reborn Team / DADADA fork",
+    "Author": "The Combat Reborn Team",
     "Name": "BossMod Reborn",
     "InternalName": "BossModReborn",
     "AssemblyVersion": "7.3.9.0",
-    "Description": "台服 v0.4.19m 驗收候選：極永恆黑暗攻略職責及指定站位提示。保留原版機制、危險範圍、分攤直線及絕伊甸既有修正。不控制角色移動。正式編譯及離線驗證完成，尚未遊戲內驗收。",
+    "Description": "提供副本戰鬥機制、危險範圍與攻略站位等輔助資訊。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
     "LoadRequiredState": 0,
@@ -17,8 +17,8 @@
       "https://raw.githubusercontent.com/awgil/ffxiv_bossmod/master/Data/image3.png"
     ],
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
-    "Punchline": "台服 v0.4.19m 驗收候選・極永恆黑暗攻略站位",
-    "Changelog": "v0.4.19m（7.3.9.0）：原候選 DLL 不變，附第三方授權文件；依使用者指示先上架，再進行遊戲實機驗收。",
+    "Punchline": "戰鬥機制、危險範圍與攻略站位提示。",
+    "Changelog": "v0.4.19m（7.3.9.0）\n・新增極永恆黑暗攻略職責及指定站位提示。\n・保留原版機制、危險範圍、分攤直線及絕伊甸既有修正；本次站位擴充不強制移動角色。\n・沿用既有 DADADA fork DLL，附第三方授權文件；已編譯及離線驗證，遊戲實機驗收待完成。",
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BossModReborn/7.3.9.0/be772cfc2e0895007097649385a890078fc694b6ef002af59af9f2db25675b2f/latest.zip",
@@ -32,7 +32,7 @@
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
     "AssemblyVersion": "1.0.1.26",
-    "Description": "台服 API13 TW02b 驗收候選。保留已選定成品及原始功能，先上架供遊戲內驗收。",
+    "Description": "提供職業技能連段與循環輔助。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
     "Tags": [
@@ -51,8 +51,8 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
-    "Punchline": "台服 API13 TW02b 職業循環助手",
-    "Changelog": "TW02b：沿用原選定 DLL，只增加三份授權與第三方通知；遊戲內驗收待完成。",
+    "Punchline": "職業技能循環與連段助手。",
+    "Changelog": "TW02b（1.0.1.26 / API13）\n・沿用原選定 DLL，保留原始功能。\n・附三份授權與第三方通知；遊戲實機驗收待完成。",
     "AcceptsFeedback": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/WrathCombo/1.0.1.26/6d5e097582fb098b68cabe441cae843c1ef185ef/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/WrathCombo/1.0.1.26/6d5e097582fb098b68cabe441cae843c1ef185ef/latest.zip",
@@ -66,7 +66,7 @@
     "InternalName": "PFRadar",
     "AssemblyVersion": "1.1.4",
     "Punchline": "繁中招募隊伍與公開戰績查詢",
-    "Description": "台服公開招募戰績查詢；v1.1.4 高難副本全名對照及雙來源目錄差異診斷。獨立開發的台服版本，實機驗收待完成。",
+    "Description": "提供招募隊伍資訊與公開戰績查詢，支援台服戰績來源。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
     "LoadPriority": 0,
@@ -82,7 +82,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "沿用 v1.1.4 既有成品。沒有更改 DLL、設定或版本；遊戲實機與完整網站即時比對仍待驗收。"
+    "Changelog": "v1.1.4\n・高難副本全名對照及雙來源目錄差異診斷。\n・沿用既有成品，未更改 DLL、設定或版本；遊戲實機與完整網站即時比對仍待驗收。"
   },
   {
     "Author": "Anomek",
@@ -127,7 +127,7 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "狩獵列車助手（台服繁中適配）。",
+    "Punchline": "狩獵列車助手。",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.117/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.117/latest.zip",
