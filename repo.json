@@ -119,7 +119,7 @@
     "Author": "NightmareXIV",
     "Name": "HuntTrainAssistant",
     "InternalName": "HuntTrainAssistant",
-    "AssemblyVersion": "1.0.2.130",
+    "AssemblyVersion": "1.0.2.134",
     "Description": "提供車頭訊息辨識、座標旗標及傳送等狩獵列車輔助功能。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -129,13 +129,13 @@
     "LoadPriority": 0,
     "Punchline": "狩獵列車助手。",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.130/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.130/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.130/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.134/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.134/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.134/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "TW08：整合手動接管、目標清除、傳送及分流確認、地圖載入與異常恢復流程；導航失聯時仍可停止交戰及釋放 BMR 控制權。離線驗證通過，遊戲實機驗收待完成。"
+    "Changelog": "TW08 v1.0.2.134：整合 .131～.134 累積優化。\n・新增可拖曳及關閉的常駐 HUD、設定自檢提示、插件狀態與乙太之光黑名單快取。\n・新增抵達耗時、效率統計及診斷匯出。\n・新增跨服伺服器候選辨識與落點高度、偏移及失敗原因診斷；不增加自動跨服或地形補償控制。\n・維持既有導航、傳送、戰鬥及控制權流程；相依 DLL 不變。\n・離線複驗通過，實機驗收待完成。保留 v1.0.2.130 回退版本。"
   },
   {
     "Author": "daemitus, croizat",
