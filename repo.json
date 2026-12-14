@@ -26,5 +26,38 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BossModReborn/7.3.9.0/be772cfc2e0895007097649385a890078fc694b6ef002af59af9f2db25675b2f/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false
+  },
+  {
+    "Author": "Team Wrath",
+    "Name": "Wrath Combo",
+    "InternalName": "WrathCombo",
+    "AssemblyVersion": "1.0.1.26",
+    "Description": "台服 API13 TW02b 驗收候選。保留已選定成品及原始功能，先上架供遊戲內驗收。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
+    "Tags": [
+      "combo",
+      "wrath",
+      "wrathcombo",
+      "auto",
+      "autorotation",
+      "rotation",
+      "pve",
+      "pvp"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
+    "Punchline": "台服 API13 TW02b 職業循環助手",
+    "Changelog": "TW02b：沿用原選定 DLL，只增加三份授權與第三方通知；遊戲內驗收待完成。",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/WrathCombo/1.0.1.26/6d5e097582fb098b68cabe441cae843c1ef185ef/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/WrathCombo/1.0.1.26/6d5e097582fb098b68cabe441cae843c1ef185ef/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/WrathCombo/1.0.1.26/6d5e097582fb098b68cabe441cae843c1ef185ef/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false
   }
 ]
