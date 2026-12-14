@@ -59,5 +59,29 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/WrathCombo/1.0.1.26/6d5e097582fb098b68cabe441cae843c1ef185ef/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false
+  },
+  {
+    "Author": "PFRadar TW contributors",
+    "Name": "PFRadar",
+    "InternalName": "PFRadar",
+    "AssemblyVersion": "1.1.4",
+    "Punchline": "繁中招募隊伍與公開戰績查詢",
+    "Description": "台服公開招募戰績查詢；v1.1.4 高難副本全名對照及雙來源目錄差異診斷。獨立開發的台服版本，實機驗收待完成。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 13,
+    "LoadPriority": 0,
+    "Tags": [
+      "Party Finder",
+      "FFLogs",
+      "TW"
+    ],
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.1.4/b479e0f1e87c39646cf19ed96316e240fe654995133415167f8aa5a3638b3645/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.1.4/b479e0f1e87c39646cf19ed96316e240fe654995133415167f8aa5a3638b3645/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.1.4/b479e0f1e87c39646cf19ed96316e240fe654995133415167f8aa5a3638b3645/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": false,
+    "Changelog": "沿用 v1.1.4 既有成品。沒有更改 DLL、設定或版本；遊戲實機與完整網站即時比對仍待驗收。"
   }
 ]
