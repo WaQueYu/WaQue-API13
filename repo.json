@@ -119,7 +119,7 @@
     "Author": "NightmareXIV",
     "Name": "HuntTrainAssistant",
     "InternalName": "HuntTrainAssistant",
-    "AssemblyVersion": "1.0.2.155",
+    "AssemblyVersion": "1.0.2.157",
     "Description": "提供車頭訊息辨識、座標旗標及傳送等狩獵列車輔助功能。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -129,13 +129,13 @@
     "LoadPriority": 0,
     "Punchline": "狩獵列車助手。",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.155/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.155/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.155/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.157/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.157/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.157/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "TW08 v1.0.2.155：集中整合 .154～.155 跨服交接及傳送控制權修正。\n・抵達明確目的世界、人物及畫面就緒、Lifestream 確認閒置且無其他本地任務才接續傳送；等待查詢限制每秒一次。\n・本地異常持續達60秒則解除待續任務，不重送或中止外部傳送。\n・同服與跨服請求共用控制權檢查，避免覆蓋排隊或執行中的傳送；跨服待續期間不另行排入傳統車頭旗標傳送。\n・保留原有跟車、導航、戰鬥策略、HUD及相依DLL。\n・API13離線編譯0錯誤／0警告；30組離線程序通過，傳送控制權DLL結構檢查9/9。完整跨服、A車、地形及FPS仍待實機驗收。\n・保留 .153及.134回退版本。"
+    "Changelog": "TW08 v1.0.2.157：集中整合 .156～.157 傳送控制權修正。\n・手動傳送及傳統旗標共用跨服待續、執行中任務與排隊互斥檢查，避免覆蓋傳送、分流或騎乘任務。\n・實際傳送前重新檢查 Lifestream 忙碌狀態及本地控制權，保留 Teleporter 優先及 Lifestream 備援。\n・忙碌期間保留最新地圖旗標資訊，不自動排入傳送；原有現代跟車、導航、戰鬥、HUD 及相依 DLL 不變。\n・API13 離線編譯 0 錯誤／0 警告；32 組離線程序通過，新增 DLL 結構檢查 10/10。\n・Lifestream 失聯安全、完整跨服、智慧地形補償及 A 車實戰與 FPS 尚待驗收。\n・保留 .155、.153 及 .134 回退版本。"
   },
   {
     "Author": "daemitus, croizat",
