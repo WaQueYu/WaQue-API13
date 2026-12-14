@@ -1,0 +1,36 @@
+{
+  "version": "1.0.1.28",
+  "name": "WrathCombo TW04 Common Dispatch Correction",
+  "candidate": true,
+  "api_level": 13,
+  "previous_version": "1.0.1.27",
+  "previous_package": "packages/WrathCombo/1.0.1.27/cd6b934f02e41e4cf71a97dce6db9a518fabcdfc/latest.zip",
+  "previous_published_dll_sha256": "b4bb442c78da3921e77a13379b702b0173b40a19c017bb0ebc108d21d0050770",
+  "release_dll_sha256": "c0ee78551650c67c17818b8d83198a623e7c16278cd612c0bcf69c79781e5e2d",
+  "package_sha256": "2f6332658724175e6959e02eab8b41a712bc40a68e05e786cf348e63ce96ec5b",
+  "package_git_blob": "365051fd89e9be9eeea55ad20c73b6422c7c62bc",
+  "package_bytes": 1076222,
+  "archive_validation": {
+    "entries": 13,
+    "unchanged_entries": 11,
+    "changed_entries": [
+      "WrathCombo.dll",
+      "WrathCombo.json"
+    ],
+    "all_crc_checked": true
+  },
+  "offline_validation": {
+    "dispatch_tail_simulation": "102/102",
+    "structural_audit": "17/17",
+    "lb_helper": "145/145",
+    "opener_regression": "44/44",
+    "unchanged_methods": 4986,
+    "modified_existing_methods": 1,
+    "modified_il_instructions": 5,
+    "branch_switch_targets": 19812,
+    "assembly_references": "unchanged",
+    "reproducible_binary": "byte-identical rerun"
+  },
+  "live_game": "not tested",
+  "scope": "Proven ProcessAutoActions control-flow correction. Cross-frame action request overlap and BMR animation lock warnings not established as resolved. Role helper true means handled, not necessarily server-confirmed."
+}

@@ -1,0 +1,45 @@
+PASS VPR: request waits for effect, no early step advance
+PASS VPR: pending request blocks next combo output
+PASS VPR: wrong action ignored
+PASS VPR: wrong SourceSequence ignored
+PASS VPR: matching effect advances exactly once
+PASS VPR: duplicate effect ignored
+PASS VPR: 600 ms action-lock pacing retained after confirmation
+PASS VPR: pacing releases after 600 ms
+PASS DRK: request waits for effect, no early step advance
+PASS DRK: pending request blocks next combo output
+PASS DRK: wrong action ignored
+PASS DRK: wrong SourceSequence ignored
+PASS DRK: matching effect advances exactly once
+PASS DRK: duplicate effect ignored
+PASS DRK: 600 ms action-lock pacing retained after confirmation
+PASS DRK: pacing releases after 600 ms
+PASS Other job: request waits for effect, no early step advance
+PASS Other job: pending request blocks next combo output
+PASS Other job: wrong action ignored
+PASS Other job: wrong SourceSequence ignored
+PASS Other job: matching effect advances exactly once
+PASS Other job: duplicate effect ignored
+PASS Other job: 600 ms action-lock pacing retained after confirmation
+PASS Other job: pacing releases after 600 ms
+PASS unexpected Action request does not alter opener state
+PASS effect without a pending request cannot advance the opener
+PASS cast-time request timeout starts after the cast, not at cast start
+PASS long cast remains held while awaiting its effect
+PASS cast completion effect advances the opener
+PASS post-cast animation-lock pacing is applied
+PASS long cast still receives the full configured timeout after cast end
+PASS missing effect fails safely after configured 3 s timeout
+PASS late effect after failure cannot advance a stale opener
+PASS late matching effect fails safely instead of advancing
+PASS effect for a changed opener step is rejected
+PASS non-Action item step keeps legacy send progression
+PASS item progression also respects action-lock pacing
+PASS unexpected item request does not progress or pace the opener
+PASS timeout floor is enforced for very low configuration values
+PASS allowed OriginalHook upgrade is tracked
+PASS allowed upgraded action effect advances the correct step
+PASS unexpected opener-step change fails safely
+PASS interrupted cast clears pending and returns to normal rotation
+PASS reset clears pending action and pacing state
+TOTAL 44/44; actual emitted helper IL executed against VPR, DRK and non-VPR fixtures.

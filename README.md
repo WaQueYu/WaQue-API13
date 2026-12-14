@@ -15,3 +15,5 @@ HuntTrainAssistant TW08（1.0.2.134 / API13）：沿用倉庫擁有者已上傳�
 SomethingNeedDoing MarketFix099（0.0.0.2 / API13）：沿用倉庫擁有者已上傳的原始 ZIP，統一版本路徑及安裝索引；上游再散布授權尚未確認，遊戲實機驗收待完成。SND Lua 配套不在安裝 ZIP 中。
 
 WrathCombo TW03（1.0.1.27 / API13）：PvE 極限技硬直防護候選版；離線驗證 145/145 與起手式回歸 44/44，保留 TW02b（1.0.1.26）及原授權通知，實機待驗收。
+
+WrathCombo TW04（1.0.1.28 / API13）：共用自動輸出流程修正候選版。僅修改 ProcessAutoActions，保留 TW03、原 LB 防護及起手式。離線模擬與回歸通過，實機待驗收。
