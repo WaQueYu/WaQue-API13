@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "Author": "The Combat Reborn Team / DADADA fork",
+    "Name": "BossMod Reborn",
+    "InternalName": "BossModReborn",
+    "AssemblyVersion": "7.3.9.0",
+    "Description": "台服 v0.4.19m 驗收候選：極永恆黑暗攻略職責及指定站位提示。保留原版機制、危險範圍、分攤直線及絕伊甸既有修正。不控制角色移動。正式編譯及離線驗證完成，尚未遊戲內驗收。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/awgil/ffxiv_bossmod/master/Data/image1.png",
+      "https://raw.githubusercontent.com/awgil/ffxiv_bossmod/master/Data/image2.png",
+      "https://raw.githubusercontent.com/awgil/ffxiv_bossmod/master/Data/image3.png"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
+    "Punchline": "台服 v0.4.19m 驗收候選・極永恆黑暗攻略站位",
+    "Changelog": "v0.4.19m（7.3.9.0）：原候選 DLL 不變，附第三方授權文件；依使用者指示先上架，再進行遊戲實機驗收。",
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BossModReborn/7.3.9.0/be772cfc2e0895007097649385a890078fc694b6ef002af59af9f2db25675b2f/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BossModReborn/7.3.9.0/be772cfc2e0895007097649385a890078fc694b6ef002af59af9f2db25675b2f/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BossModReborn/7.3.9.0/be772cfc2e0895007097649385a890078fc694b6ef002af59af9f2db25675b2f/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
