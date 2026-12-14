@@ -119,7 +119,7 @@
     "Author": "NightmareXIV",
     "Name": "HuntTrainAssistant",
     "InternalName": "HuntTrainAssistant",
-    "AssemblyVersion": "1.0.2.158",
+    "AssemblyVersion": "1.0.2.159",
     "Description": "提供車頭訊息辨識、座標旗標及傳送等狩獵列車輔助功能。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -129,13 +129,13 @@
     "LoadPriority": 0,
     "Punchline": "狩獵列車助手。",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.158/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.158/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.158/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.159/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.159/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.159/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "TW08 v1.0.2.158：Lifestream IPC 失聯及復原修正。\n・已載入但失聯時不再將 IPC 失敗誤判為閒置；解除失效訂閱並限制至少 500ms 重試，恢復後重新綁定。\n・正常忙碌狀態維持即時讀取；明確未載入時保留原有本地傳送備援。\n・保留 .156～.157 傳送互斥、跨服交接、導航、戰鬥、HUD 與相依 DLL。\n・API13 離線編譯 0 錯誤／0 警告，33 組離線程序通過，IPC 失聯模擬 16/16。\n・500ms 重試間隔、完整跨服、地形補償及 A 車實戰與 FPS 尚待實機驗收。\n・保留 .157、.155、.153 及 .134 回退版本。"
+    "Changelog": "TW08 v1.0.2.159：明確目的世界跨服連車（離線驗證候選版）。\n・新增預設關閉的跨服跟車模式，可設定固定車隊世界或以明確「目的世界：世界名稱」標籤覆寫；不猜測車頭原始世界。\n・同資料中心跨服，確認 Lifestream 閒置、控制權及目的世界後接續既有地圖／分流；坐騎或飛行中等待安全下坐騎。\n・保留原有本地模式、導航、戰鬥、IPC 失聯復原及相依 DLL。\n・API13 離線編譯 0 錯誤／0 警告；33 組離線程序通過，跟車控制器 193/193、Lifestream 22/22、設定 24/24。\n・真實聊天格式、跨服、地形補償、A 車與整體效能仍待實機驗收。保留 .158、.157、.155、.153 及 .134 回退版本。"
   },
   {
     "Author": "daemitus, croizat",
