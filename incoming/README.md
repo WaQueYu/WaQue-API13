@@ -1,0 +1,1 @@
+Place the exact prepared anomech-v072.zip in this directory to trigger the pinned import workflow. Do not upload private diagnostic files or personal settings. The importer accepts only the recorded SHA-256.
