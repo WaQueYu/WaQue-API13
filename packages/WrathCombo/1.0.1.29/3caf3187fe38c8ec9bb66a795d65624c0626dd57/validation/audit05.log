@@ -1,0 +1,16 @@
+CHANGED System.Collections.Generic.Dictionary`2<WrathCombo.Combos.CustomComboPreset,System.Boolean> WrathCombo.Services.IPC.Search::get_AutoActions()
+CHANGED System.Collections.Generic.HashSet`1<WrathCombo.Combos.CustomComboPreset> WrathCombo.Services.IPC.Search::get_EnabledActions()
+CHANGED System.Void WrathCombo.CustomComboNS.WrathOpener::TW_ClearPending()
+CHANGED System.Void WrathCombo.CustomComboNS.WrathOpener::TW_OnOpenerSent(System.UInt32,System.UInt16,System.Byte)
+CHANGED System.Void WrathCombo.CustomComboNS.WrathOpener::TW_OnOpenerEffect(System.Boolean,System.UInt32,System.UInt16)
+PASS only five existing methods modified; 4982 existing methods unchanged
+PASS all original methods retained
+PASS eight managed helper methods added
+PASS assembly references identical
+PASS all original fields retained; only 5 managed fields added
+PASS assembly version 1.0.1.29
+PASS all PvE jobs and opener lists unchanged
+PASS TW03 LB protection and TW04 dispatch unchanged
+PASS native hooks unchanged
+PASS 19827 branch/switch targets structurally valid
+AUDIT PASS; binary audit, not full in-game runtime.

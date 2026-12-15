@@ -1,0 +1,44 @@
+{
+  "version": "1.0.1.29",
+  "candidate": true,
+  "api_level": 13,
+  "previous_version": "1.0.1.28",
+  "previous_package": "packages/WrathCombo/1.0.1.28/365051fd89e9be9eeea55ad20c73b6422c7c62bc/latest.zip",
+  "base_dll_sha256": "c0ee78551650c67c17818b8d83198a623e7c16278cd612c0bcf69c79781e5e2d",
+  "release_dll_sha256": "3f3f781913bc917103f78a62445a0b58cbccb67da739264187cf8d75526a66df",
+  "compressed_dll_sha256": "75e2d34fe56e9b6a9bad178313e4b54f0ffbf8105093243ea245c3091664cc09",
+  "package_sha256": "f58260e01708d56a298f12b46125099f6455b43b705866467fd9298862d63c09",
+  "package_git_blob": "3caf3187fe38c8ec9bb66a795d65624c0626dd57",
+  "package_bytes": 1076469,
+  "archive_validation": {
+    "entries": 13,
+    "unchanged_entries": 11,
+    "unchanged_local_records": "byte-identical",
+    "new_dll_compression": "locally decompressed and SHA256 verified; transferred compressed bytes hash matched"
+  },
+  "offline_validation": {
+    "opener": "68/68 (44 existing + 24 new)",
+    "lb": "145/145",
+    "config_fixture": "7 checks; old unknown-key exceptions reproduced in isolated synthetic fixture",
+    "binary_audit": "10 checks",
+    "unchanged_methods": 4982,
+    "modified_existing_methods": 5,
+    "new_helpers": 8,
+    "branch_switch_targets": 19827,
+    "assembly_references": "unchanged",
+    "reproducible_binary": "byte-identical rerun"
+  },
+  "scope": {
+    "vpr_retry_action_ids": [
+      34637,
+      34644
+    ],
+    "retry_limit": 64,
+    "timeout_unchanged": true,
+    "balance_actions_unchanged": true,
+    "config": "typed ID lookup eliminates enum string roundtrip; no settings migration; valid live key failure was not reproduced",
+    "cross_frame_overlap": "not resolved",
+    "boss_disappearance_timeout": "unchanged"
+  },
+  "live_game": "not tested"
+}

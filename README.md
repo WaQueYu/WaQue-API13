@@ -17,3 +17,5 @@ SomethingNeedDoing MarketFix099（0.0.0.2 / API13）：沿用倉庫擁有者已�
 WrathCombo TW03（1.0.1.27 / API13）：PvE 極限技硬直防護候選版；離線驗證 145/145 與起手式回歸 44/44，保留 TW02b（1.0.1.26）及原授權通知，實機待驗收。
 
 WrathCombo TW04（1.0.1.28 / API13）：共用自動輸出流程修正候選版。僅修改 ProcessAutoActions，保留 TW03、原 LB 防護及起手式。離線模擬與回歸通過，實機待驗收。
+
+WrathCombo TW05（1.0.1.29 / API13）：毒蛇起手式第 31、37 步重試序號確認與共用設定 ID 讀取防護候選版。保留原 Balance 軸、TW04、TW03；離線驗證 68/68 起手式、145/145 LB，遊戲實機待驗收。

@@ -1,0 +1,146 @@
+PASS normal idle: no pause
+PASS casting: hold
+PASS native lock: hold
+PASS cancelled cast without confirmed effect: release
+PASS LB 197 reference duration 1930
+PASS LB 197 confirmed
+PASS LB 197 zero native lock held until boundary
+PASS LB 197 release at boundary
+PASS LB 198 reference duration 3860
+PASS LB 198 confirmed
+PASS LB 198 zero native lock held until boundary
+PASS LB 198 release at boundary
+PASS LB 199 reference duration 3860
+PASS LB 199 confirmed
+PASS LB 199 zero native lock held until boundary
+PASS LB 199 release at boundary
+PASS LB 4240 reference duration 3860
+PASS LB 4240 confirmed
+PASS LB 4240 zero native lock held until boundary
+PASS LB 4240 release at boundary
+PASS LB 4241 reference duration 3860
+PASS LB 4241 confirmed
+PASS LB 4241 zero native lock held until boundary
+PASS LB 4241 release at boundary
+PASS LB 17105 reference duration 3860
+PASS LB 17105 confirmed
+PASS LB 17105 zero native lock held until boundary
+PASS LB 17105 release at boundary
+PASS LB 200 reference duration 3860
+PASS LB 200 confirmed
+PASS LB 200 zero native lock held until boundary
+PASS LB 200 release at boundary
+PASS LB 201 reference duration 3860
+PASS LB 201 confirmed
+PASS LB 201 zero native lock held until boundary
+PASS LB 201 release at boundary
+PASS LB 202 reference duration 3700
+PASS LB 202 confirmed
+PASS LB 202 zero native lock held until boundary
+PASS LB 202 release at boundary
+PASS LB 4242 reference duration 3700
+PASS LB 4242 confirmed
+PASS LB 4242 zero native lock held until boundary
+PASS LB 4242 release at boundary
+PASS LB 4243 reference duration 3700
+PASS LB 4243 confirmed
+PASS LB 4243 zero native lock held until boundary
+PASS LB 4243 release at boundary
+PASS LB 7861 reference duration 3700
+PASS LB 7861 confirmed
+PASS LB 7861 zero native lock held until boundary
+PASS LB 7861 release at boundary
+PASS LB 24858 reference duration 3700
+PASS LB 24858 confirmed
+PASS LB 24858 zero native lock held until boundary
+PASS LB 24858 release at boundary
+PASS LB 34866 reference duration 3700
+PASS LB 34866 confirmed
+PASS LB 34866 zero native lock held until boundary
+PASS LB 34866 release at boundary
+PASS LB 4238 reference duration 3100
+PASS LB 4238 confirmed
+PASS LB 4238 zero native lock held until boundary
+PASS LB 4238 release at boundary
+PASS LB 4239 reference duration 3100
+PASS LB 4239 confirmed
+PASS LB 4239 zero native lock held until boundary
+PASS LB 4239 release at boundary
+PASS LB 203 reference duration 3100
+PASS LB 203 confirmed
+PASS LB 203 zero native lock held until boundary
+PASS LB 203 release at boundary
+PASS LB 4244 reference duration 3700
+PASS LB 4244 confirmed
+PASS LB 4244 zero native lock held until boundary
+PASS LB 4244 release at boundary
+PASS LB 4245 reference duration 3700
+PASS LB 4245 confirmed
+PASS LB 4245 zero native lock held until boundary
+PASS LB 4245 release at boundary
+PASS LB 17106 reference duration 3700
+PASS LB 17106 confirmed
+PASS LB 17106 zero native lock held until boundary
+PASS LB 17106 release at boundary
+PASS LB 204 reference duration 5100
+PASS LB 204 confirmed
+PASS LB 204 zero native lock held until boundary
+PASS LB 204 release at boundary
+PASS LB 205 reference duration 8100
+PASS LB 205 confirmed
+PASS LB 205 zero native lock held until boundary
+PASS LB 205 release at boundary
+PASS LB 4246 reference duration 8100
+PASS LB 4246 confirmed
+PASS LB 4246 zero native lock held until boundary
+PASS LB 4246 release at boundary
+PASS LB 7862 reference duration 8100
+PASS LB 7862 confirmed
+PASS LB 7862 zero native lock held until boundary
+PASS LB 7862 release at boundary
+PASS LB 34867 reference duration 8100
+PASS LB 34867 confirmed
+PASS LB 34867 zero native lock held until boundary
+PASS LB 34867 release at boundary
+PASS LB 206 reference duration 2100
+PASS LB 206 confirmed
+PASS LB 206 zero native lock held until boundary
+PASS LB 206 release at boundary
+PASS LB 207 reference duration 5130
+PASS LB 207 confirmed
+PASS LB 207 zero native lock held until boundary
+PASS LB 207 release at boundary
+PASS LB 208 reference duration 8100
+PASS LB 208 confirmed
+PASS LB 208 zero native lock held until boundary
+PASS LB 208 release at boundary
+PASS LB 4247 reference duration 8100
+PASS LB 4247 confirmed
+PASS LB 4247 zero native lock held until boundary
+PASS LB 4247 release at boundary
+PASS LB 4248 reference duration 8100
+PASS LB 4248 confirmed
+PASS LB 4248 zero native lock held until boundary
+PASS LB 4248 release at boundary
+PASS LB 24859 reference duration 8100
+PASS LB 24859 confirmed
+PASS LB 24859 zero native lock held until boundary
+PASS LB 24859 release at boundary
+PASS PvP LB ignored
+PASS mount ID collision ignored
+PASS normal GCD not latched
+PASS invalid owner ignored
+PASS VPR LB starts
+PASS duplicate effect not extended
+PASS duplicate original deadline retained
+PASS different player unaffected
+PASS real native lock outlasts fallback
+PASS native lock clears after fallback
+PASS normal effect cannot reset LB
+PASS ordinary effect does not clear active LB
+PASS sequence reused after deadline accepted
+PASS time before recorded effect ignored
+PASS new confirmed LB supersedes old
+PASS new LB own reference window
+PASS all 10 role LB1/2 and 21 job LB3 IDs
+RESULT 145/145 passed (extracted emitted helper IL; no live game)
