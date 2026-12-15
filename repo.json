@@ -171,7 +171,7 @@
     "Author": "DiscordBridge contributors",
     "Name": "DiscordBridge",
     "InternalName": "DiscordBridge",
-    "AssemblyVersion": "0.2.6.0",
+    "AssemblyVersion": "0.2.7.0",
     "DalamudApiLevel": 13,
     "Punchline": "指定 Discord 狩獵頻道的唯讀訊息橋接",
     "Description": "需 Discord 官方 RPC 授權；只監聽指定 A 車、S 怪頻道。",
@@ -182,12 +182,12 @@
       "chat"
     ],
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.6.0/48801f06c69fb5ee1f7633a6a3eaca3c75cb7a8413741283de1151611c851c79/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.6.0/48801f06c69fb5ee1f7633a6a3eaca3c75cb7a8413741283de1151611c851c79/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.6.0/48801f06c69fb5ee1f7633a6a3eaca3c75cb7a8413741283de1151611c851c79/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.7.0/089def47636d40539d2241db95a49f97e33bc2411e09aa75a56f79b3d50f919b/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.7.0/089def47636d40539d2241db95a49f97e33bc2411e09aa75a56f79b3d50f919b/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.7.0/089def47636d40539d2241db95a49f97e33bc2411e09aa75a56f79b3d50f919b/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "v0.2.6：公告文字白名單、移除裝飾符號及地圖箭頭、地名不重複、保留完整原生地圖連結。新增選用「記住授權」，Windows DPAPI 使用者範圍加密保存官方 OAuth2 憑證，帳號及設定比對、重新載入自動恢復、官方續期及清除本機授權。首次勾選需授權一次；官方續期被拒時須手動授權。140項功能測試（含Windows DPAPI）及16項API13封包測試通過，編譯0錯誤/0警告。Discord實際續期與遊戲內顯示/插旗待驗收。保留v0.2.5回退檔案。"
+    "Changelog": "v0.2.7：新增 S 怪公告生命週期、跨 ID 重複抑制、回報時間去重、重要更新簡短顯示、明確擊殺及撤下辨識。刪除線不直接視為擊殺；撤下不插旗，近期紀錄同步更新，擊殺／撤下通知預設關閉。保守30分鐘重播防護，24小時有界狀態記憶；有時間證據時拒絕舊事件。163項功能測試（含100次重播、3000筆合成壓力、72小時虛擬時間）及16項API13封包測試通過，編譯0錯誤/0警告。Lantern 實際刪除線語意及遊戲內驗收仍待確認；保留v0.2.6回退檔案。"
   }
 ]
