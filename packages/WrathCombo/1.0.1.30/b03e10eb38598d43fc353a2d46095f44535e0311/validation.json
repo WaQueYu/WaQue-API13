@@ -1,0 +1,30 @@
+{
+  "version": "1.0.1.30",
+  "candidate": true,
+  "api_level": 13,
+  "previous_version": "1.0.1.29",
+  "previous_package": "packages/WrathCombo/1.0.1.29/3caf3187fe38c8ec9bb66a795d65624c0626dd57/latest.zip",
+  "previous_package_sha256": "f58260e01708d56a298f12b46125099f6455b43b705866467fd9298862d63c09",
+  "previous_dll_sha256": "3f3f781913bc917103f78a62445a0b58cbccb67da739264187cf8d75526a66df",
+  "candidate_unversioned_sha256": "69e166189c914b6cdaf49b2a5dae5ab45b7617e59714bcaef8632ad642af68f9",
+  "release_dll_sha256": "ed28d002105bf35012968eec6f5fd8efab4e2057e56d00582d640828349826ec",
+  "compressed_dll_sha256": "3ff03046eff871b6a909f229349261af41d21700f84d34fdce471e861e857b2f",
+  "package_sha256": "ff1f20875db66d97a41a973ec5408467cb5cd6434e30f36229d64f6153d79165",
+  "package_git_blob": "b03e10eb38598d43fc353a2d46095f44535e0311",
+  "package_bytes": 1077847,
+  "archive": {
+    "entries": 13,
+    "unchanged_entries": 11
+  },
+  "offline_evidence": {
+    "scope": "isolated IL fixtures; not game runtime",
+    "opener_assertions": 7234,
+    "coil_diagnostic_cases": 5184,
+    "dispatch_cases": 61440,
+    "temporal_simulated_frames": 200000,
+    "version_conversion_unchanged_methods": 4998,
+    "branch_switch_targets": 19898
+  },
+  "live_game": "TW06F not tested",
+  "scope": "Diagnostic candidate, no claim step 7 or coil interruption fixed. Original Balance priorities unchanged. Package retains existing dependency/license entries and original unofficial nature."
+}
