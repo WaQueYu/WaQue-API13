@@ -119,7 +119,7 @@
     "Author": "NightmareXIV",
     "Name": "HuntTrainAssistant",
     "InternalName": "HuntTrainAssistant",
-    "AssemblyVersion": "1.0.2.160",
+    "AssemblyVersion": "1.0.2.161",
     "Description": "提供車頭訊息辨識、座標旗標及傳送等狩獵列車輔助功能。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -129,13 +129,13 @@
     "LoadPriority": 0,
     "Punchline": "狩獵列車助手。",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.160/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.160/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.160/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.161/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.161/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.161/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "TW08 v1.0.2.160：修正實戰中抵達 A 怪後仍懸空、手動下坐騎後無法銜接交戰。\n・導航閒置且已抵達有效落點附近時，有限次嘗試原生降落操作；確認飛行狀態解除後才下坐騎及開怪。\n・若兩次路線仍未降落但已有有效落點，保留原 A 怪，手動落地後接續原交戰流程；下一筆新旗標可解除未進戰等待。\n・保留既有導航、地面判斷、分流、跨服、BMR 控制及相依 DLL。\n・API13 離線編譯 0 錯誤／0 警告，33 組離線程序通過，跟車控制器 197/197。原生降落操作及實際 BMR 銜接尚待遊戲內驗收。\n・保留 .159 回退版本。"
+    "Changelog": "TW08 v1.0.2.161：特殊地形落點與手動降落銜接修正。\n・針對實戰奧闊帕恰山的地形拒絕案例，在有限範圍內重新取樣鄰近地面，仍須通過原有地面驗證；正常落點不增加查詢。\n・兩次降落路線失敗後保留原目標，待手動落地接續；保留距離、逾時、死亡及新旗標保護。\n・保留 .160 已實戰確認的原生降落、下坐騎、BMR 與其他既有功能。\n・API13 離線編譯 0 錯誤／0 警告；33 組回歸通過，控制器 202/202。新增地形補償仍待實機驗收。\n・保留 .160 回退版本。"
   },
   {
     "Author": "daemitus, croizat",
