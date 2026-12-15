@@ -1,8 +1,0 @@
-PASS known autoaction retained
-PASS enabled entries retained
-PASS known autoaction retained
-PASS enabled entries retained
-PASS known autoaction retained
-PASS enabled entries retained
-PASS typed identity works without Enum.Parse for known alias
-FIXTURE COMPLETE
