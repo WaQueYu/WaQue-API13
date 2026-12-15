@@ -171,7 +171,7 @@
     "Author": "DiscordBridge contributors",
     "Name": "DiscordBridge",
     "InternalName": "DiscordBridge",
-    "AssemblyVersion": "0.2.5.0",
+    "AssemblyVersion": "0.2.6.0",
     "DalamudApiLevel": 13,
     "Punchline": "指定 Discord 狩獵頻道的唯讀訊息橋接",
     "Description": "需 Discord 官方 RPC 授權；只監聽指定 A 車、S 怪頻道。",
@@ -182,12 +182,12 @@
       "chat"
     ],
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.5.0/fad04922d0f89c2887153fc8524b961ef08d90ee927ca4f21488963ccb94e62e/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.5.0/fad04922d0f89c2887153fc8524b961ef08d90ee927ca4f21488963ccb94e62e/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.5.0/fad04922d0f89c2887153fc8524b961ef08d90ee927ca4f21488963ccb94e62e/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.6.0/48801f06c69fb5ee1f7633a6a3eaca3c75cb7a8413741283de1151611c851c79/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.6.0/48801f06c69fb5ee1f7633a6a3eaca3c75cb7a8413741283de1151611c851c79/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.6.0/48801f06c69fb5ee1f7633a6a3eaca3c75cb7a8413741283de1151611c851c79/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "v0.2.5：修正 API13 地圖連結缺少結束標記，避免反白或連結範圍延伸；完整原生 MapLink、色彩與連結範圍驗證、不安全時純文字回退。加強公告特殊符號及欄位辨識，顯示實際載入版本。116項功能測試及12項實際 API13 封包邊界測試通過；編譯0錯誤/0警告。遊戲內視覺及插旗待驗收，保留v0.2.4回退檔案。"
+    "Changelog": "v0.2.6：公告文字白名單、移除裝飾符號及地圖箭頭、地名不重複、保留完整原生地圖連結。新增選用「記住授權」，Windows DPAPI 使用者範圍加密保存官方 OAuth2 憑證，帳號及設定比對、重新載入自動恢復、官方續期及清除本機授權。首次勾選需授權一次；官方續期被拒時須手動授權。140項功能測試（含Windows DPAPI）及16項API13封包測試通過，編譯0錯誤/0警告。Discord實際續期與遊戲內顯示/插旗待驗收。保留v0.2.5回退檔案。"
   }
 ]
