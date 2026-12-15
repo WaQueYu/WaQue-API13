@@ -171,7 +171,7 @@
     "Author": "DiscordBridge contributors",
     "Name": "DiscordBridge",
     "InternalName": "DiscordBridge",
-    "AssemblyVersion": "0.2.3.0",
+    "AssemblyVersion": "0.2.4.0",
     "DalamudApiLevel": 13,
     "Punchline": "指定 Discord 狩獵頻道的唯讀訊息橋接",
     "Description": "需 Discord 官方 RPC 授權；只監聽指定 A 車、S 怪頻道。",
@@ -182,12 +182,12 @@
       "chat"
     ],
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.3.0/41473ccfcb1dda68e50fbc4e85cea7bcacb150b5f995ce6851183bc1f50e6938/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.3.0/41473ccfcb1dda68e50fbc4e85cea7bcacb150b5f995ce6851183bc1f50e6938/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.3.0/41473ccfcb1dda68e50fbc4e85cea7bcacb150b5f995ce6851183bc1f50e6938/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.4.0/32d8260a43626271e5f8d14f6a9ddd4836a259b8630b70e470122f896b0ea6b8/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.4.0/32d8260a43626271e5f8d14f6a9ddd4836a259b8630b70e470122f896b0ea6b8/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.4.0/32d8260a43626271e5f8d14f6a9ddd4836a259b8630b70e470122f896b0ea6b8/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "v0.2.3：修正 Discord 表情代碼、時間重複及 ET 格式；欄位分色、原生地圖連結簡化、重要變更去重、明確死亡狀態、跨服提示、版本篩選及最近10筆本機公告。API13 編譯成功、94/94 離線測試通過。實機顏色、地圖、長時間穩定性待驗收。保留 v0.2.2 回退檔案。"
+    "Changelog": "v0.2.4：修正實機公告殘留符號與欄位辨識；同伺服器/BOSS 的相同完整公告在90秒內跨新增及更新事件去重，保留位置、開打時間與相對時間等變更。改善欄位間距、乙太石標示。108項離線測試通過，API13編譯0錯誤/0警告。實機待驗收；保留v0.2.3回退檔案。"
   }
 ]
