@@ -1,0 +1,151 @@
+{
+  "version": "7.3.9.4",
+  "revision": "FRU-stage-rings",
+  "run": "49763099072",
+  "commit": "482ff87c07175ddc2592f4b75fe75826f443576a",
+  "archive_sha256": "2f7bee87ad7b268edab631cc82e7ce4772695186bd734fb4ee4e90bf6b234875",
+  "archive_bytes": 6965408,
+  "dll_sha256": "2ca03de919648f80e274f580a3167fba5abc4b2fd7257fefd0852d919464bba6",
+  "files": {
+    "BossModReborn.deps.json": "ae9bf84b313189ec5616dacb33829b793a9dd5e34aed4cc88448f97851417687",
+    "DefaultRotationPresets.json": "74080819ca5b481ad8f6001509f3aebef8fc663d14eeea550c2d37262a54377d",
+    "BossModReborn.dll": "2ca03de919648f80e274f580a3167fba5abc4b2fd7257fefd0852d919464bba6",
+    "BossModReborn.pdb": "8642f5d8d59391b583692d47a89de889b6b443c884cb60ff5936f9b9b35ea57c",
+    "BossModReborn.json": "c2e7b83837480158fea264c142524812717b8db49856646317c92a24ad8b48ad",
+    "PInvoke.User32.dll": "4a1898b127c5aa78b5dd85a16c95fe304217b15f7b292adc2e4da5fc4b78b0d7",
+    "LICENSE-BossModReborn.txt": "9b75712108201bf7d31a976a913cc34dfe6e33bb647e93897ff90166d911bd3f",
+    "LICENSE-PInvoke-0.7.124.txt": "baebca0309090f4eca1b7a82c836cc91e48b2b92139c2280fb0ff69af922c2ae",
+    "LICENSE-SharpDX-4.2.0.txt": "ed6e2ed433cc7006268284316ae05c40ec7350903c2cc67ffe8db6cdfca887ca",
+    "LICENSE-Validation-2.4.15.txt": "134dc73413c3fcdaa99f7caa086365c7e7a1c888bc21943e15ac3a013594d271",
+    "THIRD-PARTY-NOTICES.txt": "88e0baacc251060d99d86998749152bbb40c930d97d0a93236270d801c148936",
+    "PInvoke.Kernel32.dll": "3122b9c2ccd89b0ff915f4669d60f9ffa1a4d4a8608f61f5df1b29d6298c4c44",
+    "PInvoke.Windows.Core.dll": "28dc91c7027ba45b07be564a4564cf9e4606b96b01f4b431056e7d77ab25b81c",
+    "PInvoke.Windows.ShellScalingApi.dll": "7c750898c44248b32455a15a85654c877e0cb16505e6e9bcd87bf312bab3c37c",
+    "SharpDX.Mathematics.dll": "6a3b54cd6dc0ea5ed4c1f569660a4f69c1ab5471cfdb841999d4b264e1ce4e12",
+    "SharpDX.dll": "518d45a5aaec84cb37e83ee2cf58c503ab6a25febb8c48b53316340c967e84bd",
+    "Validation.dll": "6a3adb25d2ebb3be386795111191f6a3d5e3e5675778865639f83f5f28d55bec"
+  },
+  "parts": [
+    {
+      "name": "part000.b64",
+      "sha256": "41d72feb07d4893ce33d21f108374fb939e4887944104a0e2481aa7095d84da0",
+      "size": 400000
+    },
+    {
+      "name": "part001.b64",
+      "sha256": "639295b193d28e00fbf406c30b0f0b4b410600a44c03359aa0ef0bbf47a9d4a4",
+      "size": 400000
+    },
+    {
+      "name": "part002.b64",
+      "sha256": "0edd073b8b3d24be8c641fdd301a1d40f3d313dcd71cf37eb74b0c72384fac1d",
+      "size": 400000
+    },
+    {
+      "name": "part003.b64",
+      "sha256": "d62446f987c25c72648b757a984150d042a2581c47b8b4a5a92f7fd7bddfac23",
+      "size": 400000
+    },
+    {
+      "name": "part004.b64",
+      "sha256": "069c23a17d43a480984c9a8c006a45f7d350bbf2cb5dce9bf0b0fd1937be68f9",
+      "size": 400000
+    },
+    {
+      "name": "part005.b64",
+      "sha256": "b1d6e09962853d58a577e7e34171267dfa908495615f195f5860d873f4422e70",
+      "size": 400000
+    },
+    {
+      "name": "part006.b64",
+      "sha256": "b40e78ffe8e2bda0e61a65f29b8d98ec65aba04c34a8912b38cbab186b02fa30",
+      "size": 400000
+    },
+    {
+      "name": "part007.b64",
+      "sha256": "f2f83cba61522680f75ecaa6bcac5357278c83577933de16fff139df4cfbdea1",
+      "size": 400000
+    },
+    {
+      "name": "part008.b64",
+      "sha256": "0d629a318e6fd3a8f6c36de3708b40024cd9e22420f99ac3cf6af72dc7774dc6",
+      "size": 400000
+    },
+    {
+      "name": "part009.b64",
+      "sha256": "26fb2c41bc7818ef38344da8e434a678407ffbd7b33c9db8f31871d5b60a82a9",
+      "size": 400000
+    },
+    {
+      "name": "part010.b64",
+      "sha256": "ddabfac5e44832623bbed990c638d85f10bd0081784627dbe24ce5fa084c5064",
+      "size": 400000
+    },
+    {
+      "name": "part011.b64",
+      "sha256": "b9bd4804be2073a393545ebbfff74a3b6ee136ca805649e9764c238a1ae3ef9e",
+      "size": 400000
+    },
+    {
+      "name": "part012.b64",
+      "sha256": "13b0e71d7c81d1463e090fd5389ea1e8a0b79250184a0f0350fc470de69d6579",
+      "size": 400000
+    },
+    {
+      "name": "part013.b64",
+      "sha256": "c7d79ddebf687a3893f06a5fbc4d4c62b702943959251d7e2e3d5983d6e9c136",
+      "size": 400000
+    },
+    {
+      "name": "part014.b64",
+      "sha256": "96ed104c70f4fb54cb05edfa63170c8a0382d02de3a70f115be9a8262a0c5d72",
+      "size": 400000
+    },
+    {
+      "name": "part015.b64",
+      "sha256": "c2ec1fd0e04ddce35fa69c1bf08b50a895667f1053758b5434a9d6e2397d6edc",
+      "size": 400000
+    },
+    {
+      "name": "part016.b64",
+      "sha256": "b9f3cf919585c2a66e7a799bf7b81d6100c988422f257a0700f5055e1c5d2ee8",
+      "size": 400000
+    },
+    {
+      "name": "part017.b64",
+      "sha256": "990dd42c3fd38394584f8ab439c5a3703b34b3cefec11f1ba39ad1df1b257aa5",
+      "size": 400000
+    },
+    {
+      "name": "part018.b64",
+      "sha256": "bd72d0d7d1f3b78a7bd7671249b737e2fe51e7c06bd04970a6cb706a7c4e01b5",
+      "size": 400000
+    },
+    {
+      "name": "part019.b64",
+      "sha256": "d7fd1a1448980587ca319413a2564eb777f4781256289bb8ca20c686f44c1cf4",
+      "size": 400000
+    },
+    {
+      "name": "part020.b64",
+      "sha256": "9464332f13f8f741dddf4c1f6af7a2286e2bbf40373fa661a4f5725b2228efe0",
+      "size": 400000
+    },
+    {
+      "name": "part021.b64",
+      "sha256": "b45e6aff594692fe92e968e7ec30af09a806bdcca28f06429fb637a47254fe5a",
+      "size": 400000
+    },
+    {
+      "name": "part022.b64",
+      "sha256": "ad64a9029dff101017a06f6770a5deca4cdb5d2762414d5d8bb59c7f96772a29",
+      "size": 400000
+    },
+    {
+      "name": "part023.b64",
+      "sha256": "f615a5afbc259abb1a4a7473426332fdf31b2d85e89a3a14795e765582809cbe",
+      "size": 87212
+    }
+  ],
+  "runtime_tested": false
+}
