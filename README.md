@@ -10,7 +10,7 @@ FF14 台服 Dalamud API13 插件下載來源。
 
 AnoMech v0.72（0.5.2.73 / API13）：[安裝成品與 AGPL 對應原始碼](https://github.com/WaQueYu/WaQue-API13/tree/main/packages/AnoMech/0.5.2.73)，實機驗收待完成。
 
-HuntTrainAssistant TW08（1.0.2.162 / API13）：導航穩定性、分流語意及 UI 整合候選。離線驗證通過，遊戲實機驗收待完成；保留 1.0.2.161 供回退。上游再散布授權尚未確認。
+HuntTrainAssistant TW08（1.0.2.163 / API13）：主頁與設定頁重構候選，保留 .162 核心功能。離線驗證通過，遊戲實機驗收待完成；保留 1.0.2.162 供回退。上游再散布授權尚未確認。
 
 SomethingNeedDoing MarketFix099（0.0.0.2 / API13）：沿用倉庫擁有者已上傳的原始 ZIP，統一版本路徑及安裝索引；上游再散布授權尚未確認，遊戲實機驗收待完成。SND Lua 配套不在安裝 ZIP 中。
 
