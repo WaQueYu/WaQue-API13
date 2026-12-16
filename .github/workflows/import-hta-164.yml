@@ -1,5 +1,6 @@
 name: Publish verified HTA 1.0.2.164
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths: ['incoming/*.zip']
