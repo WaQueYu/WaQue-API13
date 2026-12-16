@@ -119,7 +119,7 @@
     "Author": "NightmareXIV",
     "Name": "HuntTrainAssistant",
     "InternalName": "HuntTrainAssistant",
-    "AssemblyVersion": "1.0.2.161",
+    "AssemblyVersion": "1.0.2.162",
     "Description": "提供車頭訊息辨識、座標旗標及傳送等狩獵列車輔助功能。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -129,13 +129,13 @@
     "LoadPriority": 0,
     "Punchline": "狩獵列車助手。",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.161/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.161/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.161/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.162/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.162/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.162/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "TW08 v1.0.2.161：特殊地形落點與手動降落銜接修正。\n・針對實戰奧闊帕恰山的地形拒絕案例，在有限範圍內重新取樣鄰近地面，仍須通過原有地面驗證；正常落點不增加查詢。\n・兩次降落路線失敗後保留原目標，待手動落地接續；保留距離、逾時、死亡及新旗標保護。\n・保留 .160 已實戰確認的原生降落、下坐騎、BMR 與其他既有功能。\n・API13 離線編譯 0 錯誤／0 警告；33 組回歸通過，控制器 202/202。新增地形補償仍待實機驗收。\n・保留 .160 回退版本。"
+    "Changelog": "TW08 v1.0.2.162：導航穩定性、分流語意及 UI 整合候選。\n・新增其他插件導航占用提醒，不強制接管。\n・改善導航停止誤判、空中意外進戰、停滯及反覆移動判斷。\n・支援明確的車長轉分流語句，保留分流雙重核對與手動接管。\n・改善 YesAlready 狀態判斷，保留 .161 地形修正及交戰保護。\n・合併主頁、HUD、設定頁美化；編譯 0 錯誤／0 警告，21 組離線程序通過，核心 212/212；實機待驗收。\n・保留 .161 回退版本。"
   },
   {
     "Author": "daemitus, croizat",
