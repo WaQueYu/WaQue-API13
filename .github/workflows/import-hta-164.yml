@@ -2,7 +2,7 @@ name: Publish verified HTA 1.0.2.164
 on:
   push:
     branches: [main]
-    paths: ['incoming/hta-164.zip']
+    paths: ['incoming/**/*.zip']
 permissions:
   contents: write
 concurrency:
