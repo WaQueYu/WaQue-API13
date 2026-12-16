@@ -4,8 +4,8 @@ sha=lambda b:hashlib.sha256(b).hexdigest()
 incoming_dir=r/'incoming'
 expected_sha='fe136f2294525d33c517143fece469a71bd66932109a73f0f1cff6d7597e3a4a'
 candidates=[p for p in incoming_dir.glob('*.zip') if p.stat().st_size==816527 and sha(p.read_bytes())==expected_sha]
-assert len(candidates)==1, f'Expected exactly one matching .164 package, found {len(candidates)}'
-incoming=candidates[0]
+assert len(candidates)>=1, 'No uploaded .164 package with the approved SHA-256 was found'
+incoming=next((p for p in candidates if p.name=='hta-164.zip'), candidates[0])
 data=incoming.read_bytes()
 assert len(data)==816527 and sha(data)==expected_sha
 with zipfile.ZipFile(io.BytesIO(data)) as z:
@@ -35,5 +35,5 @@ path.parent.mkdir(parents=True,exist_ok=True)
 if not path.exists():path.write_bytes(data)
 index_path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 readme.write_text(''.join(replacement if line.startswith('HuntTrainAssistant TW08（') else line for line in lines),encoding='utf-8')
-incoming.unlink()
+for uploaded in candidates:\n    uploaded.unlink()
 print('Prepared HTA 1.0.2.164:',url,'; retained .163 rollback; other plugin rows unchanged')
