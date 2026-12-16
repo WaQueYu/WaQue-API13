@@ -1,9 +1,13 @@
 import hashlib, json, pathlib, zipfile, io
 r=pathlib.Path.cwd()
 sha=lambda b:hashlib.sha256(b).hexdigest()
-incoming=r/'incoming/hta-164.zip'
+incoming_dir=r/'incoming'
+expected_sha='fe136f2294525d33c517143fece469a71bd66932109a73f0f1cff6d7597e3a4a'
+candidates=[p for p in incoming_dir.glob('*.zip') if p.stat().st_size==816527 and sha(p.read_bytes())==expected_sha]
+assert len(candidates)==1, f'Expected exactly one matching .164 package, found {len(candidates)}'
+incoming=candidates[0]
 data=incoming.read_bytes()
-assert len(data)==816527 and sha(data)=='fe136f2294525d33c517143fece469a71bd66932109a73f0f1cff6d7597e3a4a'
+assert len(data)==816527 and sha(data)==expected_sha
 with zipfile.ZipFile(io.BytesIO(data)) as z:
     assert z.testzip() is None and len(z.namelist())==len(set(z.namelist()))==15
     names=set(z.namelist())
