@@ -1,0 +1,27 @@
+name: Publish verified HTA 1.0.2.163
+on:
+  push:
+    branches: [main]
+    paths: ['incoming/hta-163.zip']
+permissions:
+  contents: write
+concurrency:
+  group: hta-163-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'WaQueYu/WaQue-API13' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate exact package and preserve rollback
+        run: python tools/import-hta-163.py
+      - name: Commit HTA-only verified package and index atomically
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- packages/HuntTrainAssistant/1.0.2.163 incoming/hta-163.zip repo.json README.md
+          git commit -m 'Publish HTA TW08 1.0.2.163 offline-validated candidate'
+          git push origin HEAD:main
