@@ -1,0 +1,24 @@
+name: Publish verified BMR 7.3.9.2
+on:
+  push:
+    branches: [main]
+    paths: ['incoming/bmr-7392/manifest.json']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'WaQueYu/WaQue-API13' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate package and prepare BMR-only index update
+        run: python tools/import-bmr-7392.py
+      - name: Commit verified package and index atomically
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- packages/BossModReborn incoming/bmr-7392 repo.json README.md
+          git commit -m 'Publish BMR FRU candidate (7.3.9.2), preserve previous release'
+          git push origin HEAD:main
