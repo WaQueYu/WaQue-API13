@@ -34,7 +34,7 @@ assert sum(line.startswith('HuntTrainAssistant TW08（') for line in lines)==1
 path.parent.mkdir(parents=True,exist_ok=True)
 if not path.exists():path.write_bytes(data)
 index_path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-readme.write_text(''.join(replacement if line.startswith('HuntTrainAssistant TW08（') else line for line in lines),encoding='utf-8')
+readme.write_text(''.join((replacement if line.startswith('HuntTrainAssistant TW08（') else line for line in lines)),encoding='utf-8')
 for uploaded in candidates:
     uploaded.unlink()
 print('Prepared HTA 1.0.2.164:',url,'; retained .163 rollback; other plugin rows unchanged')
