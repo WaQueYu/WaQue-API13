@@ -1,0 +1,16 @@
+{
+  "plugin": "AnoMech",
+  "version": "0.5.2.76",
+  "api": 13,
+  "release_status": "user-authorized in-game test candidate; native game validation pending",
+  "install_sha256": "4e938ea649968ab21302ee37a7e9e8f59a9b3b35cc6260cd8bb4199f39807627",
+  "source_sha256": "d3ed00e20c5ff752b0c6d76a8cecf0cb2ef083a7159fc3b19ee9769080fb8820",
+  "dll_sha256": "a3d1b7481332d36d10ad465db272daf2109d85834b27dc1a5c73f4618987c7e4",
+  "build": "passed; 0 errors, 1 existing nullable warning in UltimateSuppressionScenario.cs(395)",
+  "regression": "10 new manual-control tests passed; existing 4402 test outcomes unchanged (4340 passed, 8 known failures, 54 not executed)",
+  "regression_run": 50068555253,
+  "build_run": 50069705110,
+  "native_game_validation": false,
+  "rollback": "0.5.2.75",
+  "license": "Corresponding AGPL source archive and dependency license notices included"
+}
