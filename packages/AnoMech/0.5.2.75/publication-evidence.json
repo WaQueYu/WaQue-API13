@@ -1,0 +1,13 @@
+{
+  "plugin": "AnoMech",
+  "version": "0.5.2.75",
+  "api": 13,
+  "release_status": "user-authorized candidate; native game validation pending",
+  "install_sha256": "f48fcbce4ccc2a6c7a08c5d2381c377f1c36cf8dcb5e53d577104046db343e11",
+  "source_sha256": "f6fec1f3f2fffb2b6450f67b144331d7b5b80f2b41fdffc2db56489e29b3995d",
+  "build": "passed; 0 errors, 1 existing warning",
+  "regression": "4340 passed, 8 existing failures, 54 not executed; before version-only bump",
+  "native_game_validation": false,
+  "rollback": "0.5.2.73",
+  "license": "AGPL corresponding source provided; dependency license notices included"
+}
