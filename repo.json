@@ -119,7 +119,7 @@
     "Author": "NightmareXIV",
     "Name": "HuntTrainAssistant",
     "InternalName": "HuntTrainAssistant",
-    "AssemblyVersion": "1.0.2.165",
+    "AssemblyVersion": "1.0.2.166",
     "Description": "提供車頭訊息辨識、座標旗標及傳送等狩獵列車輔助功能。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -129,13 +129,13 @@
     "LoadPriority": 0,
     "Punchline": "狩獵列車助手。",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.165/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.165/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.165/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.166/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.166/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.166/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "TW08 v1.0.2.165：UI 修正實機驗收候選。\n・修正設定頁寬版及窄版內容面板空白。\n・縮減主頁橫幅高度、調整設定頁側欄比例。\n・補強 ImGui 表格儲存格回歸及 API13 旗標欄位相容性。\n・私人 CI 編譯及 17 組 C# 程序、24 項回放通過；遊戲實機尚待驗收。\n・保留 1.0.2.164 及 1.0.2.163 回退版本。"
+    "Changelog": "TW08 v1.0.2.166：單一視窗分頁修正實機驗收候選。\n・主頁、設定、紀錄改在原視窗內切換，不再關閉主頁或開啟另一視窗。\n・保留原設定內容、操作按鈕及所有跟車功能。\n・僅變更兩個 UI 類別；本機新舊 DLL 比對其餘 1,185 筆型別、欄位及方法紀錄一致。\n・CI 編譯 0 錯誤／0 警告，17 組 C# 程序、24 項回放通過，UI 模擬 24/24；實機待驗收。\n・保留 .165 及既有回退版本。"
   },
   {
     "Author": "daemitus, croizat",
