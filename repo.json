@@ -171,7 +171,7 @@
     "Author": "DiscordBridge contributors",
     "Name": "DiscordBridge",
     "InternalName": "DiscordBridge",
-    "AssemblyVersion": "0.2.7.0",
+    "AssemblyVersion": "0.2.8.0",
     "DalamudApiLevel": 13,
     "Punchline": "指定 Discord 狩獵頻道的唯讀訊息橋接",
     "Description": "需 Discord 官方 RPC 授權；只監聽指定 A 車、S 怪頻道。",
@@ -182,12 +182,12 @@
       "chat"
     ],
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.7.0/089def47636d40539d2241db95a49f97e33bc2411e09aa75a56f79b3d50f919b/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.7.0/089def47636d40539d2241db95a49f97e33bc2411e09aa75a56f79b3d50f919b/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.7.0/089def47636d40539d2241db95a49f97e33bc2411e09aa75a56f79b3d50f919b/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.8.0/60c40e8d90e9e8f60d7dd666a6b91b0af868aee57b102b52b50c159843be81ae/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.8.0/60c40e8d90e9e8f60d7dd666a6b91b0af868aee57b102b52b50c159843be81ae/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/DiscordBridge/0.2.8.0/60c40e8d90e9e8f60d7dd666a6b91b0af868aee57b102b52b50c159843be81ae/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "v0.2.7：新增 S 怪公告生命週期、跨 ID 重複抑制、回報時間去重、重要更新簡短顯示、明確擊殺及撤下辨識。刪除線不直接視為擊殺；撤下不插旗，近期紀錄同步更新，擊殺／撤下通知預設關閉。保守30分鐘重播防護，24小時有界狀態記憶；有時間證據時拒絕舊事件。163項功能測試（含100次重播、3000筆合成壓力、72小時虛擬時間）及16項API13封包測試通過，編譯0錯誤/0警告。Lantern 實際刪除線語意及遊戲內驗收仍待確認；保留v0.2.6回退檔案。"
+    "Changelog": "v0.2.8：修正 A 車公告相鄰重複的開始及結束時間顯示。166 項測試與 API13 編譯通過，遊戲內驗收待確認。"
   }
 ]
