@@ -119,7 +119,7 @@
     "Author": "NightmareXIV",
     "Name": "HuntTrainAssistant",
     "InternalName": "HuntTrainAssistant",
-    "AssemblyVersion": "1.0.2.169",
+    "AssemblyVersion": "1.0.2.170",
     "Description": "提供車頭訊息辨識、座標旗標及傳送等狩獵列車輔助功能。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -129,13 +129,13 @@
     "LoadPriority": 0,
     "Punchline": "狩獵列車助手。",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.169/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.169/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.169/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.170/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.170/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/HuntTrainAssistant/1.0.2.170/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "TW08 v1.0.2.169：空中進戰恢復、障礙停滯與降落偏差修正（實機驗收候選）。\n・保留健康的自有飛行；意外進戰中斷後，脫戰且空閒才執行有限恢復，不干預外部導航。\n・獨立檢測反覆位移卻未接近旗標，有限次重算；保留正常繞路。\n・實際落點偏移時重新確認附近地面，維持原降落安全條件與手動接管。\n・API13 編譯 0 錯誤／0 警告，跟車回歸 235/235、回放通過；實機待驗收。\n・保留 .168 回退。"
+    "Changelog": "TW08 v1.0.2.170（實機驗收候選）\n・飛行進戰選到非 A 怪時，脫戰、解除選取且導航空閒後最多額外恢復一次。\n・改善近旗標繞圈偵測，降低側向繞路及垂直下降誤停。\n・降落前核對 A 怪現址，必要時重算落點，目標過遠則暫停追趕。\n・API13 跟車回歸 250/250，回放通過，遊戲實測待驗收。保留 .169 回退。"
   },
   {
     "Author": "daemitus, croizat",
