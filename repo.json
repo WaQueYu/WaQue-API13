@@ -194,7 +194,7 @@
     "Author": "Faye",
     "Name": "BOCCHI 新月島助手",
     "InternalName": "BOCCHI",
-    "AssemblyVersion": "1.0.1.7",
+    "AssemblyVersion": "1.0.1.8",
     "Description": "提供繁體中文（台灣）介面。\n- 查看危命任務與緊急遭遇戰及其獎勵。\n- 自動規劃路徑、傳送、尋找寶箱與胡蘿蔔。\n- 追蹤經驗值、貨幣及兩歧塔狀態。\n- 可依設定啟用全自動模式。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -217,12 +217,12 @@
     "IconUrl": "https://raw.githubusercontent.com/OhKannaDuh/OccultCrescentHelper/refs/heads/master/assets/icon.png",
     "Punchline": "新月島探索、危命任務、緊急遭遇戰與尋寶助手。",
     "AcceptsFeedback": true,
-    "Changelog": "1.0.1.7 新月島南部實機驗收候選。F5/F8 移除固定接近點與中途強制切換，FATE 改道以目前路線目標及近距離判定，基地待機新增實際抵達檢查。保留 F1 起步、CE 進圈即停、地層修正、回退與正常功能。",
-    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.7",
+    "Changelog": "1.0.1.8 新月島南部候選。傳送前後確認水晶與落地，西西弗斯及 CE38 共用洞口連續轉彎路線，西西弗斯調整末段進場。基地待機改至水晶側邊候選區，畫面方向待確認。",
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.8",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.7/d14634c90e7681908872804bba2687b8748f5a83d58f5f99bc4d51f408ed9049/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.7/d14634c90e7681908872804bba2687b8748f5a83d58f5f99bc4d51f408ed9049/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.7/d14634c90e7681908872804bba2687b8748f5a83d58f5f99bc4d51f408ed9049/latest.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.8/2eade0902392f097fc33124fae18c13b954fbb5ff56c65919b82e3ac08c8aa0e/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.8/2eade0902392f097fc33124fae18c13b954fbb5ff56c65919b82e3ac08c8aa0e/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.8/2eade0902392f097fc33124fae18c13b954fbb5ff56c65919b82e3ac08c8aa0e/latest.zip"
   }
 ]
