@@ -194,7 +194,7 @@
     "Author": "Faye",
     "Name": "BOCCHI 新月島助手",
     "InternalName": "BOCCHI",
-    "AssemblyVersion": "1.0.1.9",
+    "AssemblyVersion": "1.0.1.10",
     "Description": "提供繁體中文（台灣）介面。\n- 查看危命任務與緊急遭遇戰及其獎勵。\n- 自動規劃路徑、傳送、尋找寶箱與胡蘿蔔。\n- 追蹤經驗值、貨幣及兩歧塔狀態。\n- 可依設定啟用全自動模式。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -217,12 +217,12 @@
     "IconUrl": "https://raw.githubusercontent.com/OhKannaDuh/OccultCrescentHelper/refs/heads/master/assets/icon.png",
     "Punchline": "新月島探索、危命任務、緊急遭遇戰與尋寶助手。",
     "AcceptsFeedback": true,
-    "Changelog": "1.0.1.9 新月島南部候選。調整 FT5／CE38 水晶起步與基地待機，修正 Eldergrowth 出口。傳送確認落地、限制停滯重算、手動介入讓出導航，補強路點診斷。",
-    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.9",
+    "Changelog": "1.0.1.10 新月島南部。基地待機移至回城面向水晶右側，外部停航讓出控制，避免重走相同卡點。調整 FT8 路線、傳送成本、CE 進圈與上坐騎時機。",
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.10",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.9/0c483baf6c386dcfc23f62d81b8b50ce45e309ac26f6f3e034a807137880465d/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.9/0c483baf6c386dcfc23f62d81b8b50ce45e309ac26f6f3e034a807137880465d/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.9/0c483baf6c386dcfc23f62d81b8b50ce45e309ac26f6f3e034a807137880465d/latest.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.10/07222f553ab9154db8a3dae48f82635df1e29735751e16b346977c0635d7a08e/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.10/07222f553ab9154db8a3dae48f82635df1e29735751e16b346977c0635d7a08e/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.10/07222f553ab9154db8a3dae48f82635df1e29735751e16b346977c0635d7a08e/latest.zip"
   }
 ]
