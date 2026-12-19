@@ -194,7 +194,7 @@
     "Author": "Faye",
     "Name": "BOCCHI 新月島助手",
     "InternalName": "BOCCHI",
-    "AssemblyVersion": "1.0.1.3",
+    "AssemblyVersion": "1.0.1.4",
     "Description": "提供繁體中文（台灣）介面。\n- 查看危命任務與緊急遭遇戰及其獎勵。\n- 自動規劃路徑、傳送、尋找寶箱與胡蘿蔔。\n- 追蹤經驗值、貨幣及兩歧塔狀態。\n- 可依設定啟用全自動模式。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -217,12 +217,12 @@
     "IconUrl": "https://raw.githubusercontent.com/OhKannaDuh/OccultCrescentHelper/refs/heads/master/assets/icon.png",
     "Punchline": "新月島探索、危命任務、緊急遭遇戰與尋寶助手。",
     "AcceptsFeedback": true,
-    "Changelog": "1.0.1.3 新月島南部導航候選版（待實機驗收）。改善 F8 地形選層、CE 進圈後折返、乙太石路線估算及停止後重新尋路。",
-    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.3",
+    "Changelog": "1.0.1.4 新月島南部導航候選版（待實機驗收）。限制改道重試、處理事件消失與死亡、避免重複路線查詢，新增導航紀錄匯出。",
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.4",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.3/3a0b7ef5e68a85e34b77429f8b395c1733dfda02456640a6c8726a35355b8083/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.3/3a0b7ef5e68a85e34b77429f8b395c1733dfda02456640a6c8726a35355b8083/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.3/3a0b7ef5e68a85e34b77429f8b395c1733dfda02456640a6c8726a35355b8083/latest.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.4/a95d35b3b59d5f20b4a7f631d91335d54311d5248027f0778afcf044ff3482a0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.4/a95d35b3b59d5f20b4a7f631d91335d54311d5248027f0778afcf044ff3482a0/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.4/a95d35b3b59d5f20b4a7f631d91335d54311d5248027f0778afcf044ff3482a0/latest.zip"
   }
 ]
