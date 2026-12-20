@@ -1,6 +1,6 @@
 # BOCCHI 新月島助手 1.0.1.15
 
-2026-12-20 台服 API13 導航候選版，待實機驗收。保留原作者 Faye 及上游授權。1.0.1.15 新月島 CE 收尾、關閉紀錄自動保存與備用匯出、補給後重估及多乙太石比較，調整 FT9 與防衛指令導航。
+2026-12-20 台服 API13 導航候選版，待實機驗收。保留原作者 Faye 及上游授權。1.0.1.15 同版修正：僅異常停止時自動保存，文件/BOCCHI/Diagnostics 保留最近 5 份。手動關閉、接管及正常離島不寫檔，手動匯出不清理。
 
 [上游完整來源](https://github.com/cycleapple/BOCCHI/tree/4b6f54d3d89c78bd672dd5554c4f3b7bede70c23) 與 [Ocelot](https://github.com/OhKannaDuh/Ocelot/tree/07297de9533c41e98c0b56a91af28335726b0bba) 搭配本目錄所有變更構成本版來源。source-overlay.json 內的 modifiedSource 是每個變更檔的全文。使用 Git、Python 3.12、.NET SDK 9.0.321、Dalamud API13 開發組件，在此目錄執行以下指令。DALAMUD_HOME 指向 API13 組件目錄。
 
@@ -22,4 +22,4 @@ dotnet build BOCCHI/BOCCHI.csproj -p:Version=1.0.1.15 -p:AssemblyVersion=1.0.1.1
 
 source-overlay.json 的 version、compiled、published 與舊驗證欄位描述最初套用的基準。此版以 candidateVersion、上述建置參數及實際組件版本為準。
 
-全自動關閉時在本機文件資料夾保存最近 600 行導航紀錄，檔名 BOCCHI_1252_Stop_*.txt。可由緊急遭遇戰面板或除錯傳送面板另行匯出。實機仍待確認。
+只有服務中斷、基地未到位、任務中斷或無可用路線等異常停止時，才在文件/BOCCHI/Diagnostics 保存最近 600 行，輪替最近五份帶有自動診斷標記的檔案。手動匯出及舊版文件根目錄紀錄不清理。同版本請重新安裝以取得修正版。

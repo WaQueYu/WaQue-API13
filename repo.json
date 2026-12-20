@@ -217,12 +217,12 @@
     "IconUrl": "https://raw.githubusercontent.com/OhKannaDuh/OccultCrescentHelper/refs/heads/master/assets/icon.png",
     "Punchline": "新月島探索、危命任務、緊急遭遇戰與尋寶助手。",
     "AcceptsFeedback": true,
-    "Changelog": "1.0.1.15 新月島 CE 收尾、關閉紀錄自動保存與備用匯出、補給後重估及多乙太石比較，調整 FT9 與防衛指令導航。",
+    "Changelog": "1.0.1.15 同版修正：僅異常停止時自動保存，文件/BOCCHI/Diagnostics 保留最近 5 份。手動關閉、接管及正常離島不寫檔，手動匯出不清理。",
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.15",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.15/b5535b9d6f53e25cbabb30fb0454dd2492f8a047ffb10a87c5566b97dd3cb52f/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.15/b5535b9d6f53e25cbabb30fb0454dd2492f8a047ffb10a87c5566b97dd3cb52f/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.15/b5535b9d6f53e25cbabb30fb0454dd2492f8a047ffb10a87c5566b97dd3cb52f/latest.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.15/84d6031ddd1db83d08b1321672ae926542ae103ace188a0927b3fb4f4706357c/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.15/84d6031ddd1db83d08b1321672ae926542ae103ace188a0927b3fb4f4706357c/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.15/84d6031ddd1db83d08b1321672ae926542ae103ace188a0927b3fb4f4706357c/latest.zip"
   }
 ]
