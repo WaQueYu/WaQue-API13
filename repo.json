@@ -194,7 +194,7 @@
     "Author": "Faye",
     "Name": "BOCCHI 新月島助手",
     "InternalName": "BOCCHI",
-    "AssemblyVersion": "1.0.1.12",
+    "AssemblyVersion": "1.0.1.13",
     "Description": "提供繁體中文（台灣）介面。\n- 查看危命任務與緊急遭遇戰及其獎勵。\n- 自動規劃路徑、傳送、尋找寶箱與胡蘿蔔。\n- 追蹤經驗值、貨幣及兩歧塔狀態。\n- 可依設定啟用全自動模式。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -217,12 +217,12 @@
     "IconUrl": "https://raw.githubusercontent.com/OhKannaDuh/OccultCrescentHelper/refs/heads/master/assets/icon.png",
     "Punchline": "新月島探索、危命任務、緊急遭遇戰與尋寶助手。",
     "AcceptsFeedback": true,
-    "Changelog": "1.0.1.12 新月島實機驗收候選。排除網格斷路與錯層終點，支援自訂移動鍵及手把左搖桿接管。卡點重算前確認導航已交還，補記 CE 進圈位置及傳送耗時。",
-    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.12",
+    "Changelog": "1.0.1.13 新月島基地右側等待點靠近乙太石，限制停靠距離。",
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.13",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.12/16293c40f805214def099d0fd4b654e37f840b636883475f310b5dc44e4b65ff/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.12/16293c40f805214def099d0fd4b654e37f840b636883475f310b5dc44e4b65ff/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.12/16293c40f805214def099d0fd4b654e37f840b636883475f310b5dc44e4b65ff/latest.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.13/51cbada26f314e7ec2f1f1ef2e63b4178fbad7c2c3b396d9949194996ff3ecdb/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.13/51cbada26f314e7ec2f1f1ef2e63b4178fbad7c2c3b396d9949194996ff3ecdb/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.13/51cbada26f314e7ec2f1f1ef2e63b4178fbad7c2c3b396d9949194996ff3ecdb/latest.zip"
   }
 ]
