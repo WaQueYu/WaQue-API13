@@ -194,7 +194,7 @@
     "Author": "Faye",
     "Name": "BOCCHI 新月島助手",
     "InternalName": "BOCCHI",
-    "AssemblyVersion": "1.0.1.13",
+    "AssemblyVersion": "1.0.1.14",
     "Description": "提供繁體中文（台灣）介面。\n- 查看危命任務與緊急遭遇戰及其獎勵。\n- 自動規劃路徑、傳送、尋找寶箱與胡蘿蔔。\n- 追蹤經驗值、貨幣及兩歧塔狀態。\n- 可依設定啟用全自動模式。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -217,12 +217,12 @@
     "IconUrl": "https://raw.githubusercontent.com/OhKannaDuh/OccultCrescentHelper/refs/heads/master/assets/icon.png",
     "Punchline": "新月島探索、危命任務、緊急遭遇戰與尋寶助手。",
     "AcceptsFeedback": true,
-    "Changelog": "1.0.1.13 新月島基地右側等待點靠近乙太石，限制停靠距離。",
-    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.13",
+    "Changelog": "1.0.1.14 新月島返城後確認基地落地再接乙太石，確認傳送出口與坐騎，修正舊路線卡牆。基地待機 X38.1 Y7.5。",
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13/tree/main/sources/BOCCHI/1.0.1.14",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.13/51cbada26f314e7ec2f1f1ef2e63b4178fbad7c2c3b396d9949194996ff3ecdb/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.13/51cbada26f314e7ec2f1f1ef2e63b4178fbad7c2c3b396d9949194996ff3ecdb/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.13/51cbada26f314e7ec2f1f1ef2e63b4178fbad7c2c3b396d9949194996ff3ecdb/latest.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.14/1d0ac357f24308a7fe9f762ea104db4085469893ccc0ccb6873434ae6335e41c/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.14/1d0ac357f24308a7fe9f762ea104db4085469893ccc0ccb6873434ae6335e41c/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.14/1d0ac357f24308a7fe9f762ea104db4085469893ccc0ccb6873434ae6335e41c/latest.zip"
   }
 ]
