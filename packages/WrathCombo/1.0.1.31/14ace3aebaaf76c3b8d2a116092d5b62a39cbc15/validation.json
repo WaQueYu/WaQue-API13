@@ -1,0 +1,33 @@
+{
+  "version": "1.0.1.31",
+  "candidate": true,
+  "api_level": 13,
+  "previous_version": "1.0.1.30",
+  "previous_package": "packages/WrathCombo/1.0.1.30/b03e10eb38598d43fc353a2d46095f44535e0311/latest.zip",
+  "previous_package_sha256": "ff1f20875db66d97a41a973ec5408467cb5cd6434e30f36229d64f6153d79165",
+  "release_dll_sha256": "19e9d42e1885d5a80f7349323a2d8284d66d7cca22cd220590989a06b5895f3b",
+  "package_sha256": "227b743d9b51f995f1dddde0bb65a44fadf5ce0bbcf40cfbb33c0df779fe5db1",
+  "package_git_blob": "14ace3aebaaf76c3b8d2a116092d5b62a39cbc15",
+  "package_bytes": 926989,
+  "archive": [
+    "WrathCombo.dll",
+    "WrathCombo.json",
+    "ECommons.dll",
+    "PunishLib.dll",
+    "images/wrathcombo.png",
+    "LICENSE-WrathCombo.txt",
+    "LICENSE-ECommons.txt",
+    "LICENSE-PunishLib.txt",
+    "THIRD-PARTY-NOTICES.txt"
+  ],
+  "offline_evidence": {
+    "scope": "API13 JIT and isolated IL fixtures; no native gameplay",
+    "opener_cases": 2400,
+    "coil_diagnostic_cases": 5184,
+    "auto_gate_cases": 912000,
+    "native_status_mock_cases": 288,
+    "unchanged_methods": 4996
+  },
+  "live_game": "pending",
+  "scope": "Advanced VPR automatic single-target dispatch. No change to manual entry or Balance opener. No guarantee of server acceptance."
+}
