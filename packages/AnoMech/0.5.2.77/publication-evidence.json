@@ -1,0 +1,16 @@
+{
+  "plugin": "AnoMech",
+  "version": "0.5.2.77",
+  "api": 13,
+  "release_status": "user-authorized in-game test candidate; native game validation pending",
+  "install_sha256": "73955731ca972302df93adb8a1ebf682b0a062f7aad444f8843dfa17ec61ffc8",
+  "source_sha256": "7850b44309970d990220fca4b764ebef31ff06b5b71df4b8e09a40f18ee8f827",
+  "dll_sha256": "fa460583d0fac61d733bb4b0ff94162e8dee1efe589ce8eefaa563450457080a",
+  "build": "passed; 0 errors, 1 existing nullable warning in UltimateSuppressionScenario.cs(395)",
+  "regression": "13 P5, 3 ending and 10 control tests passed. Existing 4402 cases unchanged (4340 passed, 8 known failures, 54 not executed). Tank LB3 and NPC appearance pending in-game verification.",
+  "regression_run": 51542128636,
+  "build_run": 51543494572,
+  "native_game_validation": false,
+  "rollback": "0.5.2.76",
+  "license": "Corresponding AGPL source archive and dependency license notices included"
+}
