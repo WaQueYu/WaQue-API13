@@ -64,7 +64,7 @@
     "Author": "PFRadar TW contributors",
     "Name": "PFRadar",
     "InternalName": "PFRadar",
-    "AssemblyVersion": "1.1.5",
+    "AssemblyVersion": "1.1.6",
     "Punchline": "繁中招募隊伍與公開戰績查詢",
     "Description": "提供招募隊伍資訊與公開戰績查詢，支援台服戰績來源。",
     "ApplicableVersion": "any",
@@ -76,13 +76,13 @@
       "TW"
     ],
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.1.5/e6eb8174bbb32d55fcfcf7bdc58df728bcb01ea37844cc66df0ae890f242557f/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.1.5/e6eb8174bbb32d55fcfcf7bdc58df728bcb01ea37844cc66df0ae890f242557f/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.1.5/e6eb8174bbb32d55fcfcf7bdc58df728bcb01ea37844cc66df0ae890f242557f/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.1.6/ad99556a1c01f26a68b237b288aa1298165c7604b93ed10439a97f32897e4ef6/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.1.6/ad99556a1c01f26a68b237b288aa1298165c7604b93ed10439a97f32897e4ef6/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.1.6/ad99556a1c01f26a68b237b288aa1298165c7604b93ed10439a97f32897e4ef6/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "v1.1.5（實機測試版）\n・補刷銘牌等待延長至 12 秒，補刷逾時未顯示時可再手動補刷一次。\n・顯示可補刷人數與上限，修正辨識結束後匿名診斷仍顯示等待的問題。"
+    "Changelog": "v1.1.6（實機測試版）\n・逾時後 15 秒內才顯示或載入完成的公開銘牌也會收下，並自動關閉。\n・被晚到銘牌擋住的隊員會自動重新查詢一次，不扣補刷次數。\n・未公開的銘牌仍無法讀取。"
   },
   {
     "Author": "Anomek",
