@@ -64,7 +64,7 @@
     "Author": "PFRadar TW contributors",
     "Name": "PFRadar",
     "InternalName": "PFRadar",
-    "AssemblyVersion": "1.2.3",
+    "AssemblyVersion": "1.2.4",
     "Punchline": "繁中招募隊伍與公開戰績查詢",
     "Description": "台服公開招募戰績查詢：招募詳細比對、全隊總覽、右鍵查詢與自己小隊成績。",
     "ApplicableVersion": "any",
@@ -76,13 +76,13 @@
       "TW"
     ],
     "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.2.3/bbefa3d2b69d621200aeb5eb46fa977014610a9d0146f438fe93614525ac3b7c/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.2.3/bbefa3d2b69d621200aeb5eb46fa977014610a9d0146f438fe93614525ac3b7c/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.2.3/bbefa3d2b69d621200aeb5eb46fa977014610a9d0146f438fe93614525ac3b7c/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.2.4/9298f7facabda90c410bf43cc17fe30bf30700c4513ee515ccb3ef2706b71f2d/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.2.4/9298f7facabda90c410bf43cc17fe30bf30700c4513ee515ccb3ef2706b71f2d/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/PFRadar/1.2.4/9298f7facabda90c410bf43cc17fe30bf30700c4513ee515ccb3ef2706b71f2d/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "Changelog": "v1.2.3（實機測試版）\n・移除「使用官方 FFLogs」與憑證、伺服器代碼欄位：台服沒有官方排名，成績由 INIT 與 XIVTC 提供即可。原本有勾選的會自動關閉，不需重新設定。\n・詳細頁的 FFLogs 戰鬥報告連結照常可用。"
+    "Changelog": "v1.2.4（實機測試版）\n・絕巴哈的練習進度改為顯示 P1、P2、P3 之後，不再顯示容易誤會的「第 2 階段」。\n・網站沒有提供絕巴哈的百分比，滑鼠移上去會說明原因；實際進度可按「詳」查看最遠場次報告。"
   },
   {
     "Author": "Anomek",
