@@ -1,16 +1,16 @@
 {
   "plugin": "AnoMech",
-  "version": "0.5.2.108",
+  "version": "0.5.2.110",
   "api": 13,
   "release_status": "user-authorized in-game test candidate; native game validation pending",
-  "install_sha256": "6c3ee28fcee7df0895cda5c77edccb57d214059cc0c6f831c042d4bd514210a7",
-  "source_sha256": "5f84f8eddcc84941ab495a98f76d8280cc135ecbc4382b7bff77d3eaf396413a",
-  "dll_sha256": "11cdecc2669a814951488d07dac72827e1a1097e6a11e612e7c52b44330f13f6",
+  "install_sha256": "b077c0fa8c2a5774c9395bbe1c907aa8b4b5c1b509382e1b951f28ea5409b9af",
+  "source_sha256": "f704dd41e736524a6ce1c056f1de320de5560d042d0e1c3304fa39282ee218d7",
+  "dll_sha256": "2af12574ffca7fea2c6a64f733665f059308e84bdb3dcd70395ce0c849134d73",
   "build": "passed",
   "regression": "CI passed; same run, same commit: P1 45, series and ice 28, full fight 85, UWU New Minto 70, UWU full fight 111, UWU, TEA and UCOB demonstration 351, TEA 93, UCOB 92, P5 sections 63, FRU P5+P0 and manual control; existing 4402 outcomes unchanged (4340 passed / 8 existing failures / 54 not executed). Not verified in game.",
-  "regression_run": 52897995400,
-  "build_run": 52897995400,
+  "regression_run": 52935445656,
+  "build_run": 52935445656,
   "native_game_validation": false,
-  "rollback": "0.5.2.107",
+  "rollback": "0.5.2.109",
   "license": "Corresponding AGPL source archive and dependency license notices included"
 }
