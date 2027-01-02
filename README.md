@@ -16,4 +16,5 @@ FF14 台服 Dalamud API13 插件下載來源。
 
 - AnoMech（AGPL-3.0）：對應原始碼在各版本資料夾的 `source.zip`。
 - BOCCHI（AGPL-3.0-or-later）：對應原始碼與建置方式在 `sources/BOCCHI/<版本>/`。
+- CurrencyTracker：原作者 AtmoOmen；所用版本未附授權檔，後續版本標示 AGPL-3.0-or-later。對應原始碼在版本資料夾的 `source.zip`。
 - HuntTrainAssistant、SomethingNeedDoing：上游再散布授權尚未確認。

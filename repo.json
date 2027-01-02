@@ -224,5 +224,38 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.17/d3038f8d492c97ea80c45316e844f692d77cefa290a79c2d5643cdd6eca49742/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.17/d3038f8d492c97ea80c45316e844f692d77cefa290a79c2d5643cdd6eca49742/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/BOCCHI/1.0.1.17/d3038f8d492c97ea80c45316e844f692d77cefa290a79c2d5643cdd6eca49742/latest.zip"
+  },
+  {
+    "Author": "AtmoOmen",
+    "Name": "Currency Tracker",
+    "InternalName": "CurrencyTracker",
+    "AssemblyVersion": "1.6.3.1",
+    "Description": "記錄貨幣變動的時間、地點與來源，可查詢、匯出、自訂追蹤的貨幣並檢視圖表。\n輸入 /ct 開啟；第一次使用請在設定中把語言改為「繁體中文」。\n原作者 AtmoOmen，此為台服 API13 修正版。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/WaQueYu/WaQue-API13",
+    "Tags": [
+      "Money",
+      "Currency",
+      "Tracker",
+      "Transaction",
+      "Tomestone"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/AtmoOmen/CurrencyTracker/master/Assets/img1-CP.png"
+    ],
+    "Punchline": "記錄金幣與各種貨幣的收支。",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/AtmoOmen/CurrencyTracker/master/Assets/icon.png",
+    "Changelog": "修正台服無法記錄傳送費用的問題。插件載入與地圖內傳送已在台服實測；跨地圖傳送及其他收支來源尚未逐項確認。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/CurrencyTracker/1.6.3.1/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/CurrencyTracker/1.6.3.1/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/WaQueYu/WaQue-API13/main/packages/CurrencyTracker/1.6.3.1/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false
   }
 ]
